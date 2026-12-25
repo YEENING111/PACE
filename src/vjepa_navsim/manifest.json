@@ -1,0 +1,7 @@
+{
+  "decoder_v2.safetensors": "dcdb277737f1bbb0e2adbfc16570d41ea11dd505bb5b69f33c431cd1cdd7a141",
+  "front_v2.safetensors": "9f5f61be216787c946fbefadb29406004bdc49d5326932fa51cde078c211b03b",
+  "pace.safetensors": "bd9d7718b9e0477c3fbd41a2f892942154d0339b56e62bdf3dcc383b5deb4f71",
+  "pace_dino.safetensors": "3aa3c7f7f513031223612154d185ee35fac7badea4008ce8ed486a98439ba0e4",
+  "vae_decoder.safetensors": "bf7662059e572305659ea3eaaae95c56860cce9e3e972956e97d89e51329e126"
+}

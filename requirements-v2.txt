@@ -1,0 +1,10 @@
+# Inference on Linux x86_64, CPython 3.12.13. Install torch and torchvision first.
+torch==2.9.0
+torchvision==0.24.0
+triton==3.5.0
+numpy==2.4.4
+scipy==1.17.1
+opencv-python==5.0.0.93
+safetensors==0.7.0
+einops==0.8.2
+timm==1.0.27

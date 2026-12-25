@@ -1,0 +1,15 @@
+{
+  "causal": {
+    "n": 12146,
+    "EPDMS_original": 88.79056606993089,
+    "EPDMS_corrected": 91.80846877643579,
+    "EC": 87.2211155378486,
+    "sha256": {
+      "tokens": "19cf783cbae935fce54cc459f05be508cfb546b0d92e7a5a122d0fc0d8bd4419",
+      "index": "d74dd9cef268d287b4a22cb523735c85fce782267f1daca36e7523d0b1325153",
+      "selected_xy": "04a2a484c22750214a30e0a8e162bd8f5dd69d6b54c1553a067ed0d7460f8aea",
+      "heading_rounded_1e-8": "bc98a038f63800055763f0c643968eb86359457a044119fac4e0b5289dc0e95d",
+      "ec_at_selection": "a887c5a33f84deb5301887da369448b13f2623e928a48c95cb065b00f8cc4464"
+    }
+  }
+}
